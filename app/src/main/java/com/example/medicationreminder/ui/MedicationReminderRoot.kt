@@ -139,6 +139,7 @@ import java.util.Locale
 private enum class MainTab(val label: String) {
     TODAY("今天"),
     MEDICATIONS("用药计划"),
+    SYMPTOMS("症状参考"),
     SETTINGS("设置"),
 }
 
@@ -299,6 +300,7 @@ fun MedicationReminderRoot(viewModel: AppViewModel) {
                                     imageVector = when (item) {
                                         MainTab.TODAY -> Icons.Default.Home
                                         MainTab.MEDICATIONS -> Icons.Default.Medication
+                                        MainTab.SYMPTOMS -> Icons.Default.LocalHospital
                                         MainTab.SETTINGS -> Icons.Default.SettingsIcon
                                     },
                                     contentDescription = null,
@@ -367,6 +369,7 @@ fun MedicationReminderRoot(viewModel: AppViewModel) {
                 },
                 onArchive = viewModel::archiveMedication,
             )
+            MainTab.SYMPTOMS -> SymptomGuideScreen(modifier = Modifier.padding(padding))
             MainTab.SETTINGS -> SettingsScreen(
                 health = health,
                 preferences = preferences,
