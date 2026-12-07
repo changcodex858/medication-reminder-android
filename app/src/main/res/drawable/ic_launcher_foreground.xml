@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keep the entire supplied character inside a centered 60dp square on the
+     108dp adaptive layer, including its flowers, wings and feet. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="22.2222%"
+    android:insetTop="22.2222%"
+    android:insetRight="22.2222%"
+    android:insetBottom="22.2222%">
+    <bitmap
+        android:src="@drawable/launcher_fairy"
+        android:gravity="fill"
+        android:filter="true" />
+</inset>

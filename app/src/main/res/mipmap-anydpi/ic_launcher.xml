@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="14dp" />
+            <gradient android:angle="270" android:startColor="#FFF8F0" android:endColor="#DDECE3" />
+            <size android:width="48dp" android:height="48dp" />
+        </shape>
+    </item>
+    <item>
+        <inset android:insetLeft="8.3333%" android:insetTop="8.3333%"
+            android:insetRight="8.3333%" android:insetBottom="8.3333%">
+            <bitmap android:src="@drawable/launcher_fairy" android:gravity="fill" android:filter="true" />
+        </inset>
+    </item>
+</layer-list>
